@@ -1,0 +1,12 @@
+ID,Nombre,Edad,Email,Salario,Fecha_Contratacion,Departamento,Telefono,Activo
+1,Juan Pérez,25.0,juan@email.com,35000.0,2022-01-15,VENTAS,,True
+2,Maria Garcia,32.0,maria@email.com,42000.0,2021-03-15,TI,+34 912 345 679,True
+3,Carlos Lopez,28.0,carlos@email.com,38000.0,2020-12-01,VENTAS,+34 912 345 680,True
+4,Ana Martínez,45.0,ana@email.com,55000.0,2023-02-28,RH,+34 912 345 681,False
+5,Luis Rodriguez,29.0,luis@email.com,32000.0,2021-07-15,TI,,True
+7,Sofia Hernandez,22.0,sofia@email.com,29000.0,2023-03-15,VENTAS,+34 912 345 684,False
+8,Pedro Gomez,51.0,pedro@email.com,60000.0,2020-05-20,RH,+34 912 345 685,True
+9,Laura Díaz,33.0,laura@email.com,45000.0,2022-06-10,TI,,True
+10,Marta Fernández,27.0,marta@email.com,51000.0,2021-09-05,MARKETING,+34 912 345 687,False
+11,Javier Sánchez,41.0,javier@email.com,72000.0,2020-08-12,VENTAS,+34 912 345 688,True
+12,Elena Torres,32.0,elena@email.com,57500.0,2023-01-20,CEO,+34 912 345 689,True
